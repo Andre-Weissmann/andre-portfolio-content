@@ -1,24 +1,39 @@
 # andre-portfolio-content
 
-Version-controlled content layer for [andre-weissmann-portfolio.pplx.app](https://andre-weissmann-portfolio.pplx.app).
+**Content only** for the live portfolio site. This repo does not run a website by itself.
 
-This repo is the **content layer** -- raw project data, case studies, and assets. The application that serves it is in [`andre-portfolio-cms`](https://github.com/Andre-Weissmann/andre-portfolio-cms).
+The app that reads this content and serves the site is:
+[andre-portfolio-cms](https://github.com/Andre-Weissmann/andre-portfolio-cms)
 
-## What this repo contains
+**Live site:** [andre-weissmann-portfolio.pplx.app](https://andre-weissmann-portfolio.pplx.app)
 
-- `projects.json` -- all portfolio project metadata (titles, descriptions, tools, findings)
-- `about.json` -- bio and skills section content
-- `Bike_Sales_Dashboard.xlsx` -- Excel project source file
-- `DataProfessionals_Survey.pbix` -- Power BI project source file
+## What's in this repo
 
-## Projects in the portfolio
+| Path | Purpose |
+|---|---|
+| `projects.json` | Project cards shown on the site (titles, summaries, tools, findings, links) |
+| `about.json` | Bio, skills, and about-section copy |
+| `Bike_Sales_Dashboard.xlsx` | Excel source for the Bike Sales project |
+| `DataProfessionals_Survey.pbix` | Power BI source for the Data Professional Survey project |
 
-1. Nashville Housing Data Cleaning (SQL)
-2. BMI and Waist-to-Hip Risk Screening (Python)
-3. Power BI Data Professional Survey (Power BI)
-4. Seattle Airbnb Pricing Analysis (Tableau)
+## Projects currently listed in `projects.json`
+
+1. Nashville Housing Data Cleaning (SQL) -- scripts also in [sql-data-projects](https://github.com/Andre-Weissmann/sql-data-projects)
+2. BMI and Waist-to-Hip Ratio Calculator (Python) -- script also in [python-data-projects](https://github.com/Andre-Weissmann/python-data-projects)
+3. Data Professional Survey Dashboard (Power BI)
+4. Airbnb Seattle 2016 Analysis (Tableau)
 5. Bike Sales Dashboard (Excel)
 
-## Application layer
+## How the two portfolio repos fit together
 
-The CMS and server that reads this content lives in [`andre-portfolio-cms`](https://github.com/Andre-Weissmann/andre-portfolio-cms).
+```
+andre-portfolio-content   -->  data, JSON, .xlsx, .pbix
+andre-portfolio-cms       -->  Express + public site + admin CMS that serves it
+```
+
+If you want to change copy or project metadata, edit this repo.
+If you want to change layout, API, or admin behavior, edit `andre-portfolio-cms`.
+
+## Author
+
+**Andre Weissmann** · Chicago · Data analyst

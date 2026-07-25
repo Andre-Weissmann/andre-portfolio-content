@@ -5,7 +5,7 @@
 The app that reads this content and serves the site is:
 [andre-portfolio-cms](https://github.com/Andre-Weissmann/andre-portfolio-cms)
 
-**Live site:** [andre-weissmann-portfolio.pplx.app](https://andre-weissmann-portfolio.pplx.app)
+**Live site:** [andre-weissmann-data-portfolio.pplx.app](https://andre-weissmann-data-portfolio.pplx.app)
 
 ## What's in this repo
 

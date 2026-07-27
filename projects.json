@@ -1,15 +1,28 @@
 [
   {
+    "id": 6,
+    "title": "CMS Marketplace Quality + Federal IDR Outcomes (Project Alpha)",
+    "tool": "SQL + Python",
+    "tool_color": "#0f766e",
+    "description": "Analyzed CMS Marketplace Quality PUF for PY2026 (4,302 plans) and Federal IDR Supplemental tables for 2025 Q1-Q2. Enforced NR exclusion on star ratings, dual-engine checked five human-confirmed keepers, and documented grain limits so Quality and IDR tables are never fake-joined.",
+    "insights": "EPO leads plan types on average overall stars after NR exclusion (3.24, n=922). IDR provider prevailing share moved from 87.4% in Q1 to 88.2% in Q2. Among dual-rated plans, Plan Administration is at least 1 star above Overall in 48.8% of cases (1,531/3,139). Top three IDR initiating parties account for about 46% of listed Q2 OON items/services.",
+    "dataset_info": "Quality PUF PY2026: 4,302 rows x 9 columns (public CMS). Federal IDR Supplemental 2025 Q1-Q2 payment and initiating-party aggregates (public CMS). Current as of July 2026 downloads.",
+    "methodology": "Definition-first cleaning (exclude NR/blank from star math; never treat NR as 0). Dual-engine proof with Python and SQLite on the same files. Five keepers locked with human confirm. Honest hybrid framing: local-first DataGlow workbench path plus orchestration help disclosed. No HIPAA certification claim.",
+    "image_url": "",
+    "sort_order": 1,
+    "is_featured": true
+  },
+  {
     "id": 1,
     "title": "Nashville Housing Data Cleaning",
     "tool": "SQL",
     "tool_color": "#3b82f6",
-    "description": "Cleaned and standardized 56,477 rows of Nashville housing data using SQL Server Management Studio. Removed duplicates, standardized date formats, split address fields, and populated null values — transforming raw municipal data into an analysis-ready dataset.",
+    "description": "Cleaned and standardized 56,477 rows of Nashville housing data using SQL Server Management Studio. Removed duplicates, standardized date formats, split address fields, and populated null values \u2014 transforming raw municipal data into an analysis-ready dataset.",
     "insights": "Identified and removed hundreds of duplicate property records. Standardized 19 inconsistent column formats. Transformed raw address strings into structured city/state/zip fields. Result: a fully clean 56,477-row dataset with zero duplicates.",
     "dataset_info": "56,477 rows, 19 columns. Source: Nashville municipal housing records. Covers property sales, owner addresses, land use classifications, and sale prices across Davidson County.",
     "methodology": "Used SQL Server Management Studio. Key operations: ISNULL/COALESCE for null handling, PARSENAME and SUBSTRING for address splitting, ROW_NUMBER() OVER PARTITION for duplicate detection, ALTER TABLE for column standardization.",
     "image_url": "https://maven-uploads.s3.amazonaws.com/117568857/projects/nashville%20home.jpg",
-    "sort_order": 1,
+    "sort_order": 2,
     "is_featured": true
   },
   {
@@ -18,11 +31,11 @@
     "tool": "Python",
     "tool_color": "#f59e0b",
     "description": "Built an interactive health metrics calculator using Python (Anaconda/Jupyter). Computes BMI and waist-to-hip ratio with real-time category classification across 4 BMI ranges and sex-specific WHR thresholds.",
-    "insights": "4 BMI categories: Underweight (<18.5), Healthy Weight (18.5–24.9), Overweight (25–29.9), Above Obesity (≥30). WHR thresholds differ by biological sex. Tool provides instant clinical context for any height/weight combination.",
-    "dataset_info": "Formula-based calculator — no external dataset. Uses WHO-standard BMI formula (weight kg / height m²) and sex-specific WHR risk thresholds from clinical guidelines.",
-    "methodology": "Python with Jupyter Notebook. Libraries: pandas for data handling, ipywidgets for interactive inputs. BMI formula: weight(kg) / height(m)². WHR formula: waist(in) / hip(in).",
+    "insights": "4 BMI categories: Underweight (<18.5), Healthy Weight (18.5\u201324.9), Overweight (25\u201329.9), Above Obesity (\u226530). WHR thresholds differ by biological sex. Tool provides instant clinical context for any height/weight combination.",
+    "dataset_info": "Formula-based calculator \u2014 no external dataset. Uses WHO-standard BMI formula (weight kg / height m\u00b2) and sex-specific WHR risk thresholds from clinical guidelines.",
+    "methodology": "Python with Jupyter Notebook. Libraries: pandas for data handling, ipywidgets for interactive inputs. BMI formula: weight(kg) / height(m)\u00b2. WHR formula: waist(in) / hip(in).",
     "image_url": "https://maven-uploads.s3.amazonaws.com/117568857/projects/bmi-main.jpg",
-    "sort_order": 2,
+    "sort_order": 3,
     "is_featured": true
   },
   {
@@ -31,11 +44,11 @@
     "tool": "Power BI",
     "tool_color": "#f59e0b",
     "description": "Analyzed survey responses from 630 data professionals worldwide to uncover salary trends, tool preferences, and career satisfaction scores. Built an interactive Power BI dashboard with cross-filtering across demographics and roles.",
-    "insights": "630 participants, average age 29.87. Python is the most popular language among data professionals. Significant salary variation by job title — Data Scientists earn ~2x more than Data Analysts. Work/life balance rated higher than salary satisfaction on average.",
+    "insights": "630 participants, average age 29.87. Python is the most popular language among data professionals. Significant salary variation by job title \u2014 Data Scientists earn ~2x more than Data Analysts. Work/life balance rated higher than salary satisfaction on average.",
     "dataset_info": "630 survey responses. Fields include: job title, salary, country, programming language, years of experience, education level, industry, and satisfaction scores (salary, work/life balance, coworkers, management, upward mobility, learning opportunities).",
     "methodology": "Data cleaned in Excel, visualized in Power BI. Used DAX measures for average calculations. Cross-filtering slicers by country, job title, and gender. KPI cards for headline metrics.",
     "image_url": "https://maven-uploads.s3.amazonaws.com/117568857/projects/powerbi-dashboard.png",
-    "sort_order": 3,
+    "sort_order": 4,
     "is_featured": true
   },
   {
@@ -44,11 +57,11 @@
     "tool": "Tableau",
     "tool_color": "#0ea5e9",
     "description": "Analyzed 323,346 Airbnb listing entries across Seattle to identify revenue trends, pricing by location, and seasonal demand patterns. Built a multi-sheet Tableau dashboard with map, bar, and time-series views.",
-    "insights": "Zip code 98134 commands the highest average listing price. Revenue peaks sharply on December 25th at $2.1M — holiday demand drives a clear seasonal spike. Listings with more bedrooms generate higher per-night revenue but lower occupancy rates.",
+    "insights": "Zip code 98134 commands the highest average listing price. Revenue peaks sharply on December 25th at $2.1M \u2014 holiday demand drives a clear seasonal spike. Listings with more bedrooms generate higher per-night revenue but lower occupancy rates.",
     "dataset_info": "323,346 entries across 3 worksheets: Listings, Reviews, and Calendar. Covers all Seattle Airbnb activity in 2016. Fields include: zip code, price, number of bedrooms, availability, review scores, and host details.",
     "methodology": "Data joined across 3 sheets in Tableau using listing ID as the key. Built 5 views: avg price by zip (bar), yearly revenue (line), price by bedrooms (bar), homes by bedrooms (bar), and a full summary dashboard.",
     "image_url": "https://maven-uploads.s3.amazonaws.com/117568857/projects/Dashboard%20complete.png",
-    "sort_order": 4,
+    "sort_order": 5,
     "is_featured": true
   },
   {
@@ -57,11 +70,11 @@
     "tool": "Excel",
     "tool_color": "#22c55e",
     "description": "Built a dynamic sales performance dashboard in Microsoft Excel analyzing 1,026 bike purchase records. Used PivotTables, slicers, and custom charts to surface regional profit trends and customer demographic patterns.",
-    "insights": "Pacific Region leads all regions in profit margins. Middle Age bracket (31–54) is the highest-converting customer segment. Commute distance of 0–1 miles correlates with the highest purchase rates. Male customers slightly outpace female in total purchases.",
+    "insights": "Pacific Region leads all regions in profit margins. Middle Age bracket (31\u201354) is the highest-converting customer segment. Commute distance of 0\u20131 miles correlates with the highest purchase rates. Male customers slightly outpace female in total purchases.",
     "dataset_info": "1,026 rows, 13 columns. Fields: customer ID, marital status, gender, income, children, education, occupation, home ownership, cars, commute distance, region, age bracket, and purchase decision.",
     "methodology": "Microsoft Excel. Built PivotTables for regional and demographic segmentation. Used slicers for interactive filtering by marital status, region, and education. Custom bar and line charts for trend visualization.",
     "image_url": "https://maven-uploads.s3.amazonaws.com/117568857/projects/bike-sales.png",
-    "sort_order": 5,
+    "sort_order": 6,
     "is_featured": false
   }
 ]
